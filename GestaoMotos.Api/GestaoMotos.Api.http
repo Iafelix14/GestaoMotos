@@ -1,0 +1,6 @@
+@GestaoMotos.Api_HostAddress = http://localhost:5042
+
+GET {{GestaoMotos.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
